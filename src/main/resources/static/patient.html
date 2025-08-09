@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Paciente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Portal del Paciente</h1>
+        <h2>Buscar Doctor por Especialidad (Q17)</h2>
+        <form id="search-doctor-form">
+            <input type="text" id="specialty-search" placeholder="Ej: Cardiología" required>
+            <button type="submit">Buscar</button>
+        </form>
+        <div id="doctor-results">
+            <!-- Los resultados de la búsqueda se insertarán aquí -->
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

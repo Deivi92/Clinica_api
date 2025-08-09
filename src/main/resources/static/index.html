@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica - Inicio de Sesión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bienvenido al Sistema de Clínica</h1>
+
+        <!-- Formulario de Login para Paciente -->
+        <div class="login-form">
+            <h2>Login de Paciente (Q15)</h2>
+            <form id="patient-login-form">
+                <input type="email" id="patient-email" placeholder="Email de Paciente" value="carlos.r@mail.com" required>
+                <input type="password" id="patient-password" placeholder="Contraseña" value="patientpass" required>
+                <button type="submit">Entrar como Paciente</button>
+            </form>
+        </div>
+
+        <!-- Formulario de Login para Doctor -->
+        <div class="login-form">
+            <h2>Login de Doctor (Q14)</h2>
+            <form id="doctor-login-form">
+                <input type="email" id="doctor-email" placeholder="Email de Doctor" required>
+                <input type="password" id="doctor-password" placeholder="Contraseña" required>
+                <button type="submit">Entrar como Doctor</button>
+            </form>
+        </div>
+
+        <!-- Formulario de Login para Admin -->
+        <div class="login-form">
+            <h2>Login de Admin (Q13)</h2>
+            <form id="admin-login-form">
+                <input type="email" id="admin-email" placeholder="Email de Admin" required>
+                <input type="password" id="admin-password" placeholder="Contraseña" required>
+                <button type="submit">Entrar como Admin</button>
+            </form>
+        </div>
+        <p id="error-message" class="error-message"></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

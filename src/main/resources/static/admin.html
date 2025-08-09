@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Admin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Panel de Administrador</h1>
+        <h2>Agregar Nuevo Doctor (Q16)</h2>
+        <form id="add-doctor-form">
+            <input type="text" id="doctor-name" placeholder="Nombre Completo" required>
+            <input type="text" id="doctor-specialty" placeholder="Especialidad" required>
+            <input type="email" id="doctor-email" placeholder="Email" required>
+            <input type="password" id="doctor-password" placeholder="Contraseña" required>
+            <input type="text" id="doctor-phone" placeholder="Teléfono" required>
+            <button type="submit">Agregar Doctor</button>
+        </form>
+        <p id="success-message" class="success-message"></p>
+        <p id="error-message" class="error-message"></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
